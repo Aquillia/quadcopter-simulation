@@ -6,4 +6,4 @@ The preliminary requirements for this project to be considered successful are th
 
 More requirements may be added as the project progresses, but initial success shall be defined by the criteria above.  
   
-The initial criteria shall be evaluated using MATLAB simulations, with test conditions, results and assumptions documented.
+The initial criteria shall be evaluated using MATLAB and Simulink, with test conditions, results and assumptions documented.
