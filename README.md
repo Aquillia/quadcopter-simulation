@@ -15,3 +15,7 @@ design a controller that meets the targets in [requirements.md](requirements.md)
 - [Phase 2](docs/Quadcopter_Phase_2_Derivations.pdf): moments of inertia, thrust and reaction torques. 
 
 These are my working notes, commentary included.
+
+
+## Previous Projects
+Previous project: [Autonomous maze robot](https://github.com/Aquillia/maze-robot), built with a micro:bit and three ultrasonic sensors.
