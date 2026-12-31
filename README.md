@@ -11,7 +11,7 @@ design a controller that meets the targets in [requirements.md](requirements.md)
 **Rotation order:** roll, pitch, then yaw (body to inertial).
 
 ## Derivations
-- [Phase 1](docs/Quadcopter_Phase_1_Derivations.pdf): frames, state vector, rotation matrix
-- [Phase 2](docs/Quadcopter_Phase_2_Derivations.pdf): moments of inertia, thrust and reaction torques
+- [Phase 1](docs/Quadcopter_Phase_1_Derivations.pdf): frames, state vector, rotation matrix.  
+- [Phase 2](docs/Quadcopter_Phase_2_Derivations.pdf): moments of inertia, thrust and reaction torques. 
 
 These are my working notes, commentary included.
